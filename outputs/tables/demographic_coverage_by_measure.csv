@@ -1,0 +1,121 @@
+Measure,records,valid_numeric,valid_text,Title,Unit
+10680,54,54,0,0 tot 15 jaar,aantal
+53050,54,54,0,15 tot 25 jaar,aantal
+D000184,53,53,0,20% huishoudens met hoogste inkomen,%
+D000185,53,53,0,20% personen met hoogste inkomen,%
+53310,54,54,0,25 tot 45 jaar,aantal
+D000186,53,53,0,40% huishoudens met laagste inkomen,%
+D000187,53,53,0,40% personen met laagste inkomen,%
+53715,54,54,0,45 tot 65 jaar,aantal
+80200,54,54,0,65 jaar of ouder,aantal
+301000,53,53,0,"A Landbouw, bosbouw en visserij",aantal
+M000232,54,54,0,Aantal inkomensontvangers  ,aantal
+T001036,54,54,0,Aantal inwoners,aantal
+M008295,53,53,0,Aardgasvrije woningen,%
+M008296,53,53,0,Aardgaswoningen,%
+D000025,54,54,0,Afstand tot grote supermarkt,km
+D000028,54,54,0,Afstand tot huisartsenpraktijk,km
+D000029,54,54,0,Afstand tot kinderdagverblijf,km
+D000045,54,54,0,Afstand tot school,km
+300003,53,53,0,B-F Nijverheid en energie,aantal
+2018700,40,40,0,"Basisonderwijs, vmbo, mbo1",aantal
+M000200_2,54,54,0,Bedrijfsvestigingen totaal,aantal
+M000100,54,54,0,Bevolkingsdichtheid,aantal inwoners per km²
+M008210,53,53,0,Bouwjaar afgelopen tien jaar,%
+M008209,53,53,0,Bouwjaar meer dan tien jaar geleden,%
+H008859_1,54,54,0,Buiten Europa,aantal
+H008859_2,54,54,0,Buiten Europa,aantal
+H008859_3,54,54,0,Buiten Europa,aantal
+R00004,54,0,54,Codering,code
+M000217,54,54,0,Dekkingspercentage,code
+1050015,54,54,0,Eenpersoonshuishoudens,aantal
+H007933_1,54,54,0,Europa (exclusief Nederland),aantal
+H007933_2,54,54,0,Europa (exclusief Nederland),aantal
+H007933_3,54,54,0,Europa (exclusief Nederland),aantal
+300005,53,53,0,G+I Handel en horeca,aantal
+M000173_2,54,54,0,Geboorte relatief,per 1 000 inwoners
+M000173_1,54,54,0,Geboorte totaal,aantal
+1020,54,54,0,Gehuwd,aantal
+M000222,4,4,0,Gem. gestandaardiseerd inkomen,x 1 000 euro
+GM000C,54,0,54,Gemeentenaam,naam
+M000219_2,53,53,0,Gemiddeld aardgasverbruik,m³
+M000223,15,15,0,Gemiddeld inkomen per inkomensontvanger ,x 1 000 euro
+M000224,20,20,0,Gemiddeld inkomen per inwoner ,x 1 000 euro
+M001642,53,53,0,Gemiddelde WOZ-waarde van woningen,x 1 000 euro
+M000221_2,53,53,0,Gemiddelde elektriciteitslevering,kWh
+M008294,53,53,0,Gemiddelde elektriciteitsteruglevering,kWh
+M000114,54,54,0,Gemiddelde huishoudensgrootte,aantal
+1080,54,54,0,Gescheiden,aantal
+383105,53,53,0,"H+J Vervoer, informatie en communicatie",aantal
+2018740,45,45,0,"Havo, vwo, mbo2-4",aantal
+2018790,45,45,0,"Hbo, wo",aantal
+1016030,54,54,0,Huishoudens met kinderen,aantal
+1050010_2,54,54,0,Huishoudens totaal,aantal
+1016040,54,54,0,Huishoudens zonder kinderen,aantal
+1014850_2,53,53,0,Huurwoningen totaal,%
+A047048,53,53,0,In bezit overige verhuurders,%
+A047047,53,53,0,In bezit woningcorporatie,%
+M000125,54,0,54,"Indelingswijziging gemeente, wijk, buurt",code
+T001203,47,47,0,Jongeren met jeugdzorg in natura,aantal
+300009,53,53,0,"K-L Financiële diensten, onroerend goed",aantal
+1014800,53,53,0,Koopwoningen,%
+A025301,54,54,0,Leerlingen po,aantal
+T001345,54,54,0,Leerlingen vo (incl. vavo),aantal
+300010,53,53,0,M-N Zakelijke dienstverlening,aantal
+3000,54,54,0,Mannen,aantal
+ST0001,54,54,0,Mate van stedelijkheid,code
+M000939,53,53,0,Mediaan vermogen van particuliere huish.,x 1 000 euro
+PC000C,54,0,54,Meest voorkomende postcode,code
+A018944,54,54,0,Motorfietsen particulieren,aantal
+1012600_1,54,54,0,Nederland,aantal
+1012600_2,54,54,0,Nederland,aantal
+M001796_2,53,53,0,Nettoarbeidsparticipatie,%
+M008258,54,54,0,Niet-woningvoorraad,aantal
+M008211,54,54,0,Nieuwbouw niet-woningen,aantal
+M003003,54,54,0,Nieuwbouw woningen,aantal
+300012,53,53,0,"O-Q Overheid, onderwijs en zorg",aantal
+ST0003,54,54,0,Omgevingsadressendichtheid,per km²
+M008208,53,53,0,Onbewoonde woningen,%
+1010,54,54,0,Ongehuwd,aantal
+A047044,54,54,0,Oppervlakte land,ha
+T001455_2,54,54,0,Oppervlakte totaal,ha
+A047040,54,54,0,Oppervlakte water,ha
+ZW10290,53,53,0,Percentage eengezinswoning,%
+ZW25806,53,53,0,Percentage hoekwoning (eengezins),%
+A045561,47,47,0,Percentage jongeren jeugdzorg in natura,%
+ZW10340,53,53,0,Percentage meergezinswoning,%
+ZW25805,53,53,0,Percentage tussenwoning (eengezins),%
+ZW10300,53,53,0,Percentage twee-onder-één-kap-woning (ee,%
+ZW10320,53,53,0,Percentage vrijstaande woning (eengezins,%
+2021320,53,53,0,Percentage werknemers,%
+M000369,18,18,0,Percentage woningen met stadsverwarming,%
+2021380,53,53,0,Percentage zelfstandigen,%
+M008349,53,53,0,Personen in armoede,%
+D006837,53,53,0,Personen per soort uitkering; AO,aantal
+D000193,53,53,0,Personen per soort uitkering; AOW,aantal
+D006842,53,53,0,Personen per soort uitkering; Bijstand,aantal
+D001827,53,53,0,Personen per soort uitkering; WW,aantal
+M008348,53,53,0,Personen tot 25% boven armoedegrens,%
+M000330_1,52,52,0,Personenauto's particulieren,aantal
+A019276,52,52,0,Personenauto's particulieren; benzine,aantal
+D001045,52,52,0,Personenauto's particulieren; overige,aantal
+M000368,52,52,0,Personenauto's particulieren; per hh,per huishouden
+A018943_4,52,52,0,Personenauto's particulieren;oppervlakte,per km²
+300014,53,53,0,"R-U Cultuur, recreatie, overige diensten",aantal
+D000263,54,54,0,Scholen binnen 3 km,aantal
+R00003,54,0,54,Soort regio,omschrijving
+M000179_2,54,54,0,Sterfte relatief,per 1 000 inwoners
+M000179_1,54,54,0,Sterfte totaal,aantal
+A025294,54,54,0,Studenten hbo,aantal
+A041867,54,54,0,Studenten mbo (excl. extranei),aantal
+A025297,54,54,0,Studenten wo,aantal
+1050,54,54,0,Verweduwd,aantal
+4000,54,54,0,Vrouwen,aantal
+2021340,53,53,0,Werknemers met flexibele arbeidsrelatie,%
+2021330,53,53,0,Werknemers met vaste arbeidsrelatie,%
+M008300,54,54,0,Werkzame beroepsbevolking,aantal
+M001342_1,51,51,0,Wmo-cliënten,aantal
+M001342_2,51,51,0,Wmo-cliënten relatief,per 1 000 inwoners
+M008298,53,53,0,Woningen hoofdz. elektrisch verwarmd,%
+M008297,53,53,0,Woningen met zonnestroom,%
+M000297,54,54,0,Woningvoorraad,aantal

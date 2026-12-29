@@ -1,0 +1,79 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 4E - FINAL INTERPRETATION
+Date: 2026-12-28
+
+A. RESEARCH QUESTION
+How do neighborhood demographics and housing
+characteristics relate to partial residential
+energy-related carbon estimates across Leiden,
+and how does heating infrastructure complicate
+their interpretation?
+
+B. SAMPLE
+Total CBS neighborhoods: 54
+Complete observations: 53
+
+C. HEATING COVERAGE GROUPS
+# A tibble: 4 × 5
+  heating_group neighborhoods mean_carbon_t median_carbon_t mean_household_size
+  <fct>                 <int>         <dbl>           <dbl>               <dbl>
+1 Not reported             35         2.49            2.44                 1.72
+2 Below 20%                 5         2.01            1.97                 1.7 
+3 20-79%                    7         1.46            1.49                 1.81
+4 80%+                      6         0.852           0.848                2.05
+
+D. ADJUSTED MODEL SENSITIVITY
+               sample  n   estimate     lower      upper     p_value
+1   All neighborhoods 53 -1.3012544 -2.105187 -0.4973217 0.002072732
+2  Heating unreported 35 -0.4533615 -1.279623  0.3729005 0.271710905
+3    Heating reported 18  0.1291733 -1.284928  1.5432750 0.847488965
+4 Reported, below 80% 12 -0.2015650 -1.174995  0.7718646 0.645781380
+
+E. KEY FINDINGS
+The full-sample household-size coefficient is
+negative after adjusting for housing type and
+solar-equipped housing share.
+
+The coefficient is not stable across the
+district-heating reporting subsamples.
+
+Reported heating coverage is strongly associated
+with the partial gas-plus-grid carbon indicator.
+
+This association is not evidence that district
+heating has zero or lower total emissions.
+
+F. IMPORTANT LIMITATIONS
+The carbon indicator excludes delivered
+district-heating emissions.
+
+Unreported heating share is unknown, not zero.
+
+The carbon measure is per dwelling, whereas
+household size is per household.
+
+Grid electricity delivery is not total
+electricity consumption.
+
+Group means are not weighted by population
+or dwelling counts.
+
+Regression estimates are ecological
+associations, not causal effects.
+
+Small subsamples have wide uncertainty.
+
+Differences in subgroup significance do not
+themselves establish differences in effects.
+
+G. PORTFOLIO CONCLUSION
+Neighborhood carbon comparisons depend on
+which energy carriers are measured.
+
+Demographic relationships must be interpreted
+alongside housing and heating infrastructure.
+
+This study demonstrates reproducible spatial
+analysis and transparent measurement limits.
+
+END OF PHASE 4E REPORT

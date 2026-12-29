@@ -1,0 +1,46 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 5C - FINAL RESEARCH FIGURES
+Date: 2026-12-28
+
+A. SAMPLE
+Neighborhoods: 53
+Valid resident proxies: 53
+
+B. CORRELATIONS
+Household size vs partial carbon/dwelling: 0.1544
+Household size vs resident proxy: -0.0972
+Multifamily share vs partial carbon: -0.4461
+
+C. DENOMINATOR AUDIT
+  neighborhoods valid_proxy households_above_dwellings median_households_per_dwelling
+1            53          53                         48                       1.078032
+
+D. INTERPRETATION
+The dwelling-based measure is a reported
+energy-derived partial carbon estimate.
+
+The resident proxy is calculated by multiplying
+average partial carbon per dwelling by CBS
+housing stock and dividing by CBS population.
+
+The proxy is NOT measured per-capita emissions.
+The numerator and denominator may represent
+different underlying statistical universes.
+
+A negative correlation with household size
+may arise mechanically from normalization.
+It cannot independently establish household
+economies of scale or causal effects.
+
+The multifamily relationship is observational.
+Heating infrastructure and housing type
+may be associated with one another.
+
+District-heating emissions are excluded.
+Unreported heating percentages are unknown.
+
+E. PUBLICATION DECISION
+Review both figures and denominator validity
+before including them in the final portfolio.
+
+END OF PHASE 5C REPORT

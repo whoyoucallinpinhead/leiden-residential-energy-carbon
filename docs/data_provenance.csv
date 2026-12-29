@@ -1,0 +1,3 @@
+dataset,CBS_ID,reference_year,extraction_audit_date,source
+Demographics,85984NED,2024,2026-12-28,CBS OData v1
+Residential energy,86159NED,2024,2026-12-28,CBS OData v1

@@ -1,0 +1,75 @@
+LEIDEN HOUSEHOLD ENERGY PARADOX
+PHASE 1D - DATA COVERAGE AUDIT
+Audit date: 2026-12-28
+
+A. GEOGRAPHIC COVERAGE
+Demographic regions: 54
+Energy regions: 54
+Shared regions: 54
+Demographic-only regions: 0
+Energy-only regions: 0
+
+B. ENERGY COVERAGE
+# A tibble: 4 × 10
+  Measure Title                                   Unit  records neighborhoods valid_neighborhoods missing_records
+  <chr>   <chr>                                   <chr>   <int>         <int>               <int>           <int>
+1 M000219 Gemiddeld aardgasverbruik               m3         53            53                  53               0
+2 M000221 Gemiddelde elektriciteitslevering       kWh        53            53                  53               0
+3 M002874 Stadsverwarming                         %          18            18                  18               0
+4 M007944 Gemiddelde netto elektriciteitslevering kWh        53            53                  53               0
+  minimum median maximum
+    <dbl>  <dbl>   <dbl>
+1     0    720    1310  
+2  1200   2040    3180  
+3     7.7   53.8    97.5
+4  1200   1840    2370  
+
+C. RELEVANT DEMOGRAPHIC VARIABLES
+# A tibble: 31 × 3
+   Identifier Title                                    Unit        
+   <chr>      <chr>                                    <chr>       
+ 1 T001036    Aantal inwoners                          aantal      
+ 2 1050010_2  Huishoudens totaal                       aantal      
+ 3 1050015    Eenpersoonshuishoudens                   aantal      
+ 4 1016040    Huishoudens zonder kinderen              aantal      
+ 5 1016030    Huishoudens met kinderen                 aantal      
+ 6 M000114    Gemiddelde huishoudensgrootte            aantal      
+ 7 M000297    Woningvoorraad                           aantal      
+ 8 M003003    Nieuwbouw woningen                       aantal      
+ 9 M008258    Niet-woningvoorraad                      aantal      
+10 M008211    Nieuwbouw niet-woningen                  aantal      
+11 M001642    Gemiddelde WOZ-waarde van woningen       x 1 000 euro
+12 ZW10290    Percentage eengezinswoning               %           
+13 ZW25805    Percentage tussenwoning (eengezins)      %           
+14 ZW25806    Percentage hoekwoning (eengezins)        %           
+15 ZW10300    Percentage twee-onder-één-kap-woning (ee %           
+16 ZW10320    Percentage vrijstaande woning (eengezins %           
+17 ZW10340    Percentage meergezinswoning              %           
+18 M008208    Onbewoonde woningen                      %           
+19 1014800    Koopwoningen                             %           
+20 1014850_2  Huurwoningen totaal                      %           
+21 A047047    In bezit woningcorporatie                %           
+22 M008209    Bouwjaar meer dan tien jaar geleden      %           
+23 M008210    Bouwjaar afgelopen tien jaar             %           
+24 M000369    Percentage woningen met stadsverwarming  %           
+25 M008295    Aardgasvrije woningen                    %           
+26 M008296    Aardgaswoningen                          %           
+27 M008297    Woningen met zonnestroom                 %           
+28 M008298    Woningen hoofdz. elektrisch verwarmd     %           
+29 M000224    Gemiddeld inkomen per inwoner            x 1 000 euro
+30 D000186    40% huishoudens met laagste inkomen      %           
+31 D000184    20% huishoudens met hoogste inkomen      %           
+
+D. AVAILABLE DEMOGRAPHIC MEASURE COUNT
+Total measures: 120
+Candidate measures: 31
+
+E. STILL REQUIRES VALIDATION
+Household versus dwelling denominator
+Population coverage and exclusions
+Suppression and zero values
+District heating sensitivity
+Solar electricity interpretation
+Spatial geometry and joins
+
+END OF PHASE 1D REPORT

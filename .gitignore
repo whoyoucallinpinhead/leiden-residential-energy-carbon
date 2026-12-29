@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+._*
+
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Credentials and environment
+.Renviron
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.bak
+*~
+*.log
+
+# Editor folders
+.vscode/
+.idea/
+
+# Archive artifacts
+__MACOSX/
+
+# Local test copies
+reproduction_test/
+local_scratch/
+
+# GeoPackage/SQLite temporary files
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal

@@ -1,0 +1,56 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 2C - SPATIAL DIAGNOSTICS
+Date: 2026-12-28
+
+A. SAMPLE AND GEOMETRY
+Total neighborhoods: 54
+Complete observations: 53
+Isolated neighborhoods: 0
+Invalid geometries: 0
+
+B. MORAN'S I - ELECTRICITY DELIVERY
+
+	Monte-Carlo simulation of Moran I
+
+data:  analysis$electricity_kwh_dwelling 
+weights: spatial_weights  
+number of simulations + 1: 1000 
+
+statistic = 0.032303, observed rank = 745, p-value = 0.51
+alternative hypothesis: two.sided
+
+
+C. MORAN'S I - ADJUSTED MODEL RESIDUALS
+
+	Monte-Carlo simulation of Moran I
+
+data:  analysis$residual_kwh 
+weights: spatial_weights  
+number of simulations + 1: 1000 
+
+statistic = 0.079598, observed rank = 883, p-value = 0.234
+alternative hypothesis: two.sided
+
+
+D. GROSS VS NET ELECTRICITY
+Mean delivery gap (kWh/dwelling): 280
+Median delivery gap (kWh/dwelling): 220
+Correlation between solar share and delivery gap: 0.9718
+
+E. ADJUSTED MODEL
+Model R-squared: 0.6388
+Household-size coefficient: -20.465
+
+F. METHODOLOGICAL LIMITATIONS
+Neighborhood-level associations only.
+Queen-contiguity spatial weights used.
+Isolated polygons receive zero spatial lag.
+Moran tests use 999 random permutations.
+Bivariate categories use equal-count groups.
+Ties may be divided between categories.
+Electricity delivery is not total electricity use.
+Gross-minus-net is not measured solar generation.
+Spatial clustering does not establish causation.
+Carbon emissions have not yet been estimated.
+
+END OF PHASE 2C REPORT

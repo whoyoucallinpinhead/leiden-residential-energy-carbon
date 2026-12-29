@@ -1,0 +1,25 @@
+LEIDEN HOUSEHOLD ENERGY PARADOX
+PHASE 1F - SPATIAL VALIDATION
+Date: 2026-12-28
+
+Neighborhoods: 54
+Valid core observations: 53
+CRS EPSG: 28992
+Invalid geometries: 0
+
+MAPS
+leiden_household_size_2024.png
+leiden_electricity_2024.png
+
+CLASSIFICATION
+Five equal-count categories.
+Categories describe relative neighborhood rankings.
+They do not represent equal numeric intervals.
+Tied values may cross class boundaries.
+
+INTERPRETATION
+Electricity is average grid delivery per dwelling.
+Electricity delivery is not total energy consumption.
+District heating requires separate treatment.
+
+END OF PHASE 1F REPORT

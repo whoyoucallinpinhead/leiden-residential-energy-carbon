@@ -1,0 +1,129 @@
+Identifier,Title,Unit,Description
+T001036,Aantal inwoners,aantal,NA
+1050010_2,Huishoudens totaal,aantal,Totaal particuliere huishoudens.
+1050015,Eenpersoonshuishoudens,aantal,Een particulier huishouden bestaande uit één persoon.
+1016040,Huishoudens zonder kinderen,aantal,"Meerpersoonshuishoudens zonder kinderen bestaan uit niet-gehuwde paren zonder kinderen, echtparen zonder kinderen en overige huishoudens."
+1016030,Huishoudens met kinderen,aantal,"Meerpersoonshuishoudens met kinderen bestaan uit niet-gehuwde paren met kinderen, echtparen met kinderen en eenouderhuishoudens."
+M000114,Gemiddelde huishoudensgrootte,aantal,Dit gemiddelde is berekend als het aantal in particuliere huishoudens levende personen gedeeld door het aantal particuliere huishoudens.
+M000297,Woningvoorraad,aantal,Het totale aantal woningen op 1 januari van het desbetreffende jaar. Een woning is een verblijfsobject met minimaal een woonfunctie en eventueel één of meer andere gebruiksfuncties.
+M003003,Nieuwbouw woningen,aantal,Het totale aantal woningen door nieuwbouw aan de voorraad toegevoegd in het desbetreffende jaar. Alle verblijfsobjecten met minimaal een woonfunctie en eventueel een of meer andere gebruiksfuncties worden als woning aangemerkt.
+M008258,Niet-woningvoorraad,aantal,"Het totale aantal niet-woningen op 1 januari van het desbetreffende jaar. Een niet-woning heeft geen woonfunctie, maar kan wel meerdere andere gebruiksfuncties hebben."
+M008211,Nieuwbouw niet-woningen,aantal,"Het totale aantal niet-woningen door nieuwbouw aan de voorraad toegevoegd in het desbetreffende jaar. Een niet-woning heeft geen woonfunctie, maar kan wel meerdere andere gebruiksfuncties hebben."
+M001642,Gemiddelde WOZ-waarde van woningen,x 1 000 euro,"Voor de bepaling van de gemiddelde WOZ-waarde van woningen wordt alleen gebruik gemaakt van BAG-objecten met een woonfunctie waarvoor een WOZ-waarde bekend is en die tussen de 10 duizend en de 5 miljoen euro ligt. 
+
+Er wordt geen gemiddelde WOZ-waarde bepaald voor een regio als:
+-	de woningvoorraad kleiner is dan 20 woningen
+-	er voor minder dan 20 woningen een WOZ-waarde bekend is
+-	er voor minder dan 85 procent van de woningen een WOZ-waarde bekend is.
+
+De gemiddelde woningwaarde wordt bepaald met de waardepeildatum van voorgaand jaar, bijv:
+- 2024: waardepeildatum 1 januari 2023
+
+"
+ZW10290,Percentage eengezinswoning,%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal eengezinswoningen is vermeld als percentage van de totale woningvoorraad en wordt alleen vermeld bij minimaal 20 woningen.
+Eengezinswoning: Elke woning die tevens een geheel pand vormt. Hieronder vallen vrijstaande woningen, aaneengebouwde woningen, zoals twee onder één kap gebouwde hele huizen, boerderijen met woningen en voorts alle rijenhuizen.
+"
+ZW25805,Percentage tussenwoning (eengezins),%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal tussenwoningen is vermeld als afgerond geheel percentage van de totale woningvoorraad en wordt alleen vermeld bij minimaal 20 woningen.
+Tussenwoningen zijn woningen gelegen in een rij met drie of meer aaneengesloten panden die aan twee of meer zijden verbonden zijn met de andere panden in de rij.
+"
+ZW25806,Percentage hoekwoning (eengezins),%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal hoekwoningen is vermeld als afgerond geheel percentage van de totale woningvoorraad en wordt alleen vermeld bij minimaal 20 woningen.
+Hoekwoningen zijn woningen in een rij van drie of meer aaneengesloten panden gelegen op de hoek en dus met één ander pand een zijde delen.
+"
+ZW10300,Percentage twee-onder-één-kap-woning (ee,%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal twee-onder-een-kapwoningen is vermeld als afgerond geheel percentage van de totale woningvoorraad en wordt alleen vermeld bij minimaal 20 woningen.
+Twee-onder-één-kapwoningen zijn twee woningen (panden) die één zijde met elkaar delen.
+"
+ZW10320,Percentage vrijstaande woning (eengezins,%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal vrijstaande woningen is vermeld als afgerond geheel percentage van de totale woningvoorraad en wordt alleen vermeld bij minimaal 20 woningen.
+Vrijstaande woningen zijn woningen die niet verbonden zijn met andere panden.
+"
+ZW10340,Percentage meergezinswoning,%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal meergezinswoningen is vermeld als percentage van de totale woningvoorraad en wordt alleen vermeld bij minimaal 20 woningen.
+Meergezinswoning : Elke woning die samen met andere woonruimten c.q. bedrijfsruimten een geheel pand vormt. Hieronder vallen flats, galerij-, portiek-, beneden- en bovenwoningen, appartementen en woningen boven bedrijfsruimten, voor zover deze zijn voorzien van een buiten de bedrijfsruimte gelegen toegangsdeur.
+
+"
+M008208,Onbewoonde woningen,%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal leegstaande woningen is vermeld als percentage van de totale woningvoorraad en wordt alleen vermeld bij minimaal 20 woningen.
+Niet-bewoonde woningen: Woningen waar op de peildatum 1 januari niemand stond ingeschreven in de Basisregistratie Personen (BRP).
+
+"
+1014800,Koopwoningen,%,"Woningen die eigendom zijn van de (toekomstige) bewoner(s) of in gebruik als tweede woning. 
+
+Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal is vermeld als percentage van het totaal aantal woningen en vermeld bij 20 woningen of meer per buurt en wanneer het aandeel woningen met eigendom onbekend 50 procent of minder bedroeg.
+
+"
+1014850_2,Huurwoningen totaal,%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal is vermeld als percentage van het totaal aantal woningen en vermeld bij 20 woningen of meer per buurt en wanneer het aandeel woningen met eigendom onbekend 50 procent of minder bedroeg.
+"
+A047047,In bezit woningcorporatie,%,"Huurwoningen in eigendom van 'toegelaten instellingen volkshuisvesting'. Het betreft het aantal huurwoningen waarvan is vastgesteld dat de eigenaar een toegelaten instelling is. Het betreft niet het aantal sociale huurwoningen, omdat er alleen is vastgesteld wie de eigenaar is en er niet is gekeken naar de hoogte van de huurprijs.
+Toegelaten instellingen: woningbouwvereniging, woningstichting, woningcorporatie. 
+Sociale huurwoningen: woningen met een huur onder de liberalisatiegrens.
+
+Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal is vermeld als percentage van het totaal aantal woningen en vermeld bij 20 woningen of meer per buurt en wanneer het aandeel woningen met eigendom onbekend 50 procent of minder bedroeg.
+
+"
+M008209,Bouwjaar meer dan tien jaar geleden,%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal woningen met bouwjaar meer dan tien jaar geleden, uitgedrukt in hele procenten van het totaal aantal woningen. Het percentage is vermeld bij 20 woningen of meer per buurt.
+"
+M008210,Bouwjaar afgelopen tien jaar,%,"Peildatum: 1 januari van het desbetreffende jaar.
+Het aantal woningen met bouwjaar tien of minder jaar geleden, uitgedrukt in hele procenten van het totaal aantal woningen. Het percentage is vermeld bij 20 woningen of meer per buurt.
+"
+M000369,Percentage woningen met stadsverwarming,%,"Stadswarmtewoningen zijn sterk regio gebonden vanwege de ligging van warmtenetten. Ze worden geïdentificeerd als woningen zonder gaslevering in postcodegebieden waarvan op basis van postcodelijsten bekend is dat er stadswarmte ligt en/of op basis van energielabels. Vanwege het ontbreken van gegevens van warmteleveringen op adresniveau, kent de bepaling een relatief grote onzekerheid.
+Om onthulling van informatie over individuele huishoudens  te voorkomen zijn subpopulaties kleiner dan 100 woningen onderdrukt. Door afronding en onderdrukking tellen de verschillende subpopulaties niet altijd op tot de totale populatie.
+Vanwege de grotere onzekerheid worden alleen aandelen stadsverwarming vanaf 3 procent gepubliceerd.
+
+De cijfers zijn afgerond op hele percentages.
+"
+M008295,Aardgasvrije woningen,%,"Het aandeel woningen dat geen gas verbruikt, maar hoofdzakelijk elektrisch is verwarmd en/of gekoppeld is aan stadsverwarming. De gaslevering is hier gelijk aan nul of er is geen gasaansluiting geconstateerd. 
+Om onthulling van informatie over individuele huishoudens  te voorkomen zijn subpopulaties kleiner dan 100 woningen onderdrukt. Door afronding en onderdrukking tellen de verschillende subpopulaties niet altijd op tot de totale populatie.
+
+De cijfers zijn afgerond op hele percentages.
+"
+M008296,Aardgaswoningen,%,"Het aandeel woningen dat hoofdzakelijk is verwarmd door middel van individuele CV of blokverwarming op gas. Bij deze woningen is geen elektrische verwarming en/of stadsverwarming geconstateerd. 
+Om onthulling van informatie over individuele huishoudens  te voorkomen zijn subpopulaties kleiner dan 100 woningen onderdrukt. Door afronding en onderdrukking tellen de verschillende subpopulaties niet altijd op tot de totale populatie.
+
+De cijfers zijn afgerond op hele percentages.
+"
+M008297,Woningen met zonnestroom,%,"Het aandeel woningen met een  of meer zonnestroominstallaties. 
+Om onthulling van informatie over individuele huishoudens  te voorkomen zijn subpopulaties kleiner dan 100 woningen onderdrukt. Door afronding en onderdrukking tellen de verschillende subpopulaties niet altijd op tot de totale populatie.
+"
+M008298,Woningen hoofdz. elektrisch verwarmd,%,"Het aandeel woningen dat hoofdzakelijk elektrisch is verwarmd, bijvoorbeeld via warmtepompen of stadsverwarming. 
+Deze groep woningen is afgeleid uit gegevens over ISDE-subsidie, energielabels en/of maandelijks elektriciteitsverbruik. Om onthulling van informatie over individuele huishoudens  te voorkomen zijn subpopulaties kleiner dan 100 woningen onderdrukt. Door afronding en onderdrukking tellen de verschillende subpopulaties niet altijd op tot de totale populatie.
+De cijfers zijn afgerond op hele percentages.
+"
+M000224,Gemiddeld inkomen per inwoner ,x 1 000 euro,"Het rekenkundig gemiddeld persoonlijk inkomen per persoon op basis van de totale bevolking in particuliere huishoudens.
+De waarde is vermeld bij minimaal 2.500 personen in particuliere huishoudens per regio.
+
+Het betreft voorlopige cijfers.
+"
+D000186,40% huishoudens met laagste inkomen,%,"Aandeel particuliere huishoudens die behoren tot de landelijke 40% huishoudens met het laagste huishoudensinkomen.
+Particuliere huishoudens zijn ingedeeld naar hoogte van het besteedbaar huishoudensinkomen. 
+De indeling vindt plaats nadat huishoudens landelijk zijn gerangschikt van laag naar hoog besteedbaar huishoudensinkomen. Tot de laagste 40-procent-groep worden de veertig procent huishoudens met het laagste besteedbaar inkomen gerekend.
+Het percentage is vermeld bij minimaal 100 particuliere huishoudens per regio. 
+
+Het besteedbaar inkomen van particuliere huishoudens bestaat uit het bruto-inkomen verminderd met: 
+- betaalde inkomensoverdrachten, zoals alimentatie van de ex-echtgeno(o)t(e);
+- premies inkomensverzekeringen zoals premies betaald voor sociale verzekeringen, volksverzekeringen en particuliere verzekeringen in verband met werkloosheid, arbeidsongeschiktheid en ouderdom en nabestaanden;
+- premies ziektekostenverzekeringen;
+- belastingen op inkomen en vermogen.
+
+Het betreft voorlopige cijfers.
+"
+D000184,20% huishoudens met hoogste inkomen,%,"Aandeel particuliere huishoudens die behoren tot de landelijke 20% huishoudens met het hoogste huishoudensinkomen.
+Particuliere huishoudens zijn ingedeeld naar hoogte van het besteedbaar huishoudensinkomen. 
+De indeling vindt plaats nadat huishoudens landelijk zijn gerangschikt van laag naar hoog besteedbaar huishoudensinkomen. Tot de hoogste 20-procent-groep worden de twintig procent huishoudens met het hoogste besteedbaar inkomen gerekend.
+Het percentage is vermeld bij minimaal 100 particuliere huishoudens per regio. 
+
+Het besteedbaar inkomen van particuliere huishoudens bestaat uit het bruto-inkomen verminderd met: 
+- betaalde inkomensoverdrachten, zoals alimentatie van de ex-echtgeno(o)t(e);
+- premies inkomensverzekeringen zoals premies betaald voor sociale verzekeringen, volksverzekeringen en particuliere verzekeringen in verband met werkloosheid, arbeidsongeschiktheid en ouderdom en nabestaanden;
+- premies ziektekostenverzekeringen;
+- belastingen op inkomen en vermogen.
+
+Het betreft voorlopige cijfers.
+"

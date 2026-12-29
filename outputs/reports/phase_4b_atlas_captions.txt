@@ -1,0 +1,31 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 4B - FINAL ATLAS CAPTIONS
+
+FIGURE 1: THREE-PANEL ATLAS
+A. Estimated partial energy-related CO2e per dwelling.
+B. Average household size by neighborhood.
+C. Reported district-heating share of homes.
+
+The three panels depict distinct measures.
+Partial CO2e excludes delivered district heat.
+Heating data are not reported for all neighborhoods.
+Grey means missing, not zero.
+
+FIGURE 2: BIVARIATE MAP
+Household size and partial CO2e are classified
+into three relative groups for each variable.
+The map does not establish causal relationships.
+
+SOURCE
+CBS neighborhood statistics and residential energy, 2024.
+PDOK/CBS neighborhood boundaries, 2024.
+
+IMPORTANT LIMITATIONS
+This is not a complete carbon footprint.
+Per-dwelling figures are not per-capita figures.
+District-heating emissions are excluded.
+Electricity delivery differs from total use.
+Neighborhood averages cannot identify
+individual household behavior.
+
+END OF PHASE 4B NOTES

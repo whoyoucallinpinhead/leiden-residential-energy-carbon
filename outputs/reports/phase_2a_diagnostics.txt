@@ -1,0 +1,72 @@
+LEIDEN HOUSEHOLD ENERGY PARADOX
+PHASE 2A - EXPLORATORY STATISTICS
+Date: 2026-12-28
+
+A. SAMPLE
+Total CBS neighborhoods: 54
+Complete-case analysis sample: 53
+
+B. CORRELATIONS
+                                    relationship  n pearson_r spearman_rho    pearson_p
+      Household size vs electricity per dwelling 53    0.6455       0.6011 0.0000001807
+            Household size vs per-resident proxy 53   -0.6049      -0.6806 0.0000016098
+ Single-person share vs electricity per dwelling 53   -0.6363      -0.5792 0.0000003038
+       Single-person share vs per-resident proxy 53    0.5937       0.6866 0.0000027952
+
+C. ELECTRICITY PER DWELLING MODEL
+
+Call:
+lm(formula = electricity_kwh_dwelling ~ average_household_size, 
+    data = analysis)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-469.43 -175.99  -34.26  141.60 1200.22 
+
+Coefficients:
+                       Estimate Std. Error t value    Pr(>|t|)    
+(Intercept)              1048.7      186.1   5.635 0.000000760 ***
+average_household_size    620.7      102.8   6.035 0.000000181 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 295.2 on 51 degrees of freedom
+Multiple R-squared:  0.4166,	Adjusted R-squared:  0.4052 
+F-statistic: 36.42 on 1 and 51 DF,  p-value: 0.0000001807
+
+
+D. MOST INFLUENTIAL NEIGHBORHOODS
+# A tibble: 10 × 5
+   WijkenEnBuurten average_household_size electricity_kwh_dwelling standardized_residual cooks_distance
+   <chr>                            <dbl>                    <dbl>                 <dbl>          <dbl>
+ 1 BU05460505                         1.5                     3180                 4.12          0.240 
+ 2 BU05460704                         1                       1200                -1.67          0.138 
+ 3 BU05460409                         2.3                     3080                 2.10          0.125 
+ 4 BU05460700                         1.2                     1330                -1.62          0.0802
+ 5 BU05460703                         2                       2880                 2.02          0.0536
+ 6 BU05460702                         2.2                     2820                 1.40          0.0429
+ 7 BU05460000                         1.2                     2120                 1.14          0.0398
+ 8 BU05460801                         2.5                     2820                 0.777         0.0278
+ 9 BU05460500                         1.7                     2550                 1.53          0.0230
+10 BU05460404                         2.1                     2030                -1.11          0.0206
+
+E. INFLUENCE SENSITIVITY
+Highest-influence code: BU05460505
+Full-sample Pearson r: 0.6455
+Pearson r without highest-influence area: 0.7389
+
+F. INTERPRETATION WARNINGS
+These are ecological neighborhood-level associations.
+Electricity delivery is not total electricity use.
+The per-resident proxy is NOT directly measured.
+Dividing by household size mechanically links the
+proxy outcome to its household-size predictor.
+A negative proxy relationship alone cannot establish
+a genuine household economies-of-scale effect.
+Neighborhoods are not statistically independent
+in the same way as randomly sampled households.
+P-values are descriptive and should be interpreted
+cautiously given spatial dependence.
+Models do not establish causation.
+
+END OF PHASE 2A REPORT

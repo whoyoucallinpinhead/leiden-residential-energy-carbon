@@ -1,0 +1,34 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 3C - CARBON AND DEMOGRAPHICS ATLAS
+Date: 2026-12-28
+
+A. COVERAGE
+Total polygons: 54
+Complete bivariate observations: 53
+District heating observations: 18
+Neighborhoods with >=80% reported district heat: 6
+
+B. DISTRICT HEATING VS PARTIAL CARBON
+Pearson r: -0.9648
+Spearman rho: -0.9752
+
+C. CLASSIFICATION COUNTS
+         Carbon
+Household  1  2  3
+        1  5 10  5
+        2  6  8  3
+        3  7  0  9
+
+D. OUTPUT FIGURES
+05_leiden_carbon_household_bivariate_2024.png
+09_district_heat_vs_partial_carbon.png
+06_leiden_partial_carbon_heat_warning_2024.png
+
+E. RESEARCH CAUTIONS
+Carbon estimates exclude delivered district heat.
+District-heating correlation uses reporting areas only.
+Household-size classes are neighborhood-level.
+Quantile classes are relative, not equal intervals.
+No causal or complete-footprint claim is justified.
+
+END OF PHASE 3C REPORT

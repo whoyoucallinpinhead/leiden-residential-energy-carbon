@@ -1,0 +1,85 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 4C - FINAL FINDINGS AND INTERPRETATION
+Date: 2026-12-28
+
+A. RESEARCH FOCUS
+How do neighborhood demographics and housing
+characteristics relate to partial residential
+energy-related carbon estimates across Leiden?
+
+B. SAMPLE
+CBS neighborhoods: 54
+Complete-case neighborhoods: 53
+
+C. DESCRIPTIVE CARBON RESULTS
+Mean partial carbon: 2.122 t CO2e/dwelling/year
+Median partial carbon: 2.206 t CO2e/dwelling/year
+
+D. HOUSEHOLD SIZE ASSOCIATION
+Unadjusted Pearson r: 0.1544
+Unadjusted R-squared: 0.0238
+Unadjusted household-size coefficient: 0.3084 t CO2e/dwelling/year per additional person
+
+E. ADJUSTED CARBON MODEL
+Adjusted-model R-squared: 0.348
+Adjusted household-size coefficient: -1.3013
+Adjusted household-size p-value: 0.002073
+Household size retains a statistically detectable conditional association in the adjusted model.
+
+F. MODEL COMPARISON
+                model  n  r_squared adjusted_r_squared residual_sd_t      AIC
+   M1: Household size 53 0.02384238        0.004702033     0.7930285 129.7878
+   M2: + Housing type 53 0.29636956        0.268224340     0.6799880 114.4371
+ M3: + Solar adoption 53 0.34798917        0.308070138     0.6612159 112.3990
+
+G. CORRELATIONS
+                           relationship  n  pearson_r spearman_rho
+       Household size vs partial carbon 53  0.1544098    0.1068105
+  Multifamily housing vs partial carbon 53 -0.4460857   -0.4333972
+ Solar-equipped homes vs partial carbon 53  0.4237746    0.3062773
+     District heating vs partial carbon 18 -0.9648199   -0.9752322
+
+H. ADJUSTED COEFFICIENTS
+                model              term    estimate   std_error        p_value      conf_low    conf_high
+ M3: + Solar adoption       (Intercept)  4.94166192 0.935540254 0.000002919818  3.0616233879  6.821700445
+ M3: + Solar adoption    household_size -1.30125443 0.400051059 0.002072732271 -2.1051871305 -0.497321725
+ M3: + Solar adoption multifamily_share -0.01701234 0.006738397 0.014868059017 -0.0305536565 -0.003471027
+ M3: + Solar adoption       solar_share  0.02218156 0.011261963 0.054551083079 -0.0004502016  0.044813324
+
+I. INFLUENCE SENSITIVITY
+                                 statistic      value
+             Most influential neighborhood BU05460900
+                   Maximum Cook's distance     0.2198
+        Full M3 household-size coefficient   -1.30125
+ M3 coefficient excluding influential area   -1.20266
+
+J. INTERPRETATION AND CAUTIONS
+The carbon indicator is partial, not total.
+Natural gas and grid electricity are included.
+Delivered district-heating emissions are excluded.
+The 18 reported district-heating observations
+do not establish coverage in unreported areas.
+A low partial estimate is not necessarily
+evidence of a low complete carbon footprint.
+Gross electricity delivery is not total use.
+Solar adoption may be related to housing type
+and other neighborhood characteristics.
+Household-size and dwelling denominators differ.
+No direct household-level behavior is observed.
+Neighborhood observations are ecological.
+Statistical associations are not causal.
+Spatial dependence and influential areas
+must be considered in interpretation.
+Carbon estimates are based on selected
+emission factors rather than measured emissions.
+Results should not be extrapolated to
+citywide or individual carbon footprints.
+
+K. PORTFOLIO POSITIONING
+This study demonstrates reproducible
+CBS/PDOK data integration, spatial analysis,
+carbon-factor calculations, regression
+diagnostics, cartographic communication,
+and transparent treatment of missing data.
+
+END OF PHASE 4C REPORT

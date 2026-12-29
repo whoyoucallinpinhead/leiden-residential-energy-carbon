@@ -1,0 +1,30 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 3B - CARBON ATLAS VALIDATION
+Date: 2026-12-28
+
+A. GEOGRAPHIC COVERAGE
+Total neighborhoods: 54
+Valid carbon records: 53
+Reported district-heating percentages: 18
+
+B. COMBINED PARTIAL EMISSIONS
+Minimum, kg CO2e/dwelling: 394
+Median, kg CO2e/dwelling: 2206
+Maximum, kg CO2e/dwelling: 3817
+
+C. DISTRICT-HEATING CAVEAT
+Low gas-related estimates do not imply
+low total heating emissions.
+Delivered district-heat energy is not included.
+Missing district-heating percentages are unknown.
+
+D. GENERATED MAPS
+01_leiden_gas_co2e_2024.png
+02_leiden_grid_co2e_2024.png
+03_leiden_partial_co2e_2024.png
+04_leiden_district_heating_2024.png
+
+E. GIS OUTPUT
+data/processed/leiden_2024_carbon_atlas.gpkg
+
+END OF PHASE 3B REPORT

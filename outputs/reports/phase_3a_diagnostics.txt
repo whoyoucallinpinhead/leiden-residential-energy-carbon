@@ -1,0 +1,59 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 3A - PARTIAL CARBON ESTIMATION AUDIT
+Date: 2026-12-28
+
+A. FACTORS
+Gas WTW factor: 2.134 kg CO2e/Nm3
+Electricity WTW factor: 0.328 kg CO2e/kWh
+
+B. COVERAGE
+Total CBS neighborhoods: 54
+Valid partial carbon proxy: 53
+Reported district-heating percentages: 18
+District heating >=10% (among reported): 16
+Zero-gas observations: 1
+
+C. DESCRIPTIVE STATISTICS
+# A tibble: 4 × 6
+  indicator                         n mean_kg_per_dwelling median_kg_per_dwelling min_kg_per_dwelling
+  <chr>                         <int>                <dbl>                  <dbl>               <dbl>
+1 Gas-related CO2e                 53                1419.                  1536.                  0 
+2 Grid-electricity-related CO2e    53                 704.                   669.                394.
+3 Combined partial CO2e            53                2122.                  2206.                394.
+4 Net-grid sensitivity scenario    53                2030.                  2176.                394.
+  max_kg_per_dwelling
+                <dbl>
+1               2796.
+2               1043.
+3               3817.
+4               3552.
+
+D. FIVE HIGHEST PARTIAL PROXIES
+# A tibble: 5 × 3
+  WijkenEnBuurten partial_co2e_kg_per_dwelling district_heating_homes_pct
+  <chr>                                  <dbl>                      <dbl>
+1 BU05460505                             3817.                         NA
+2 BU05460702                             3720.                         NA
+3 BU05460409                             3550.                         NA
+4 BU05460403                             3397.                         NA
+5 BU05460801                             3187                          NA
+
+E. FIVE LOWEST PARTIAL PROXIES
+# A tibble: 5 × 4
+  WijkenEnBuurten partial_co2e_kg_per_dwelling district_heating_homes_pct zero_gas_flag
+  <chr>                                  <dbl>                      <dbl> <lgl>        
+1 BU05460704                              394.                         NA TRUE         
+2 BU05460700                              522.                         97 FALSE        
+3 BU05460902                              635.                         95 FALSE        
+4 BU05460903                              791.                         94 FALSE        
+5 BU05460900                              905.                         90 FALSE        
+
+F. DATA WARNINGS
+Partial gas-plus-grid proxy, not total carbon.
+District-heat emissions are not included.
+Gross/net electricity scenarios are not measured
+solar generation or avoided carbon emissions.
+Neighborhood averages are unweighted in summary stats.
+Per-capita and city-total figures not calculated.
+
+END OF PHASE 3A REPORT

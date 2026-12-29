@@ -1,0 +1,62 @@
+LEIDEN HOUSEHOLD ENERGY PARADOX
+PHASE 1E - ANALYTICAL DATASET AUDIT
+Date: 2026-12-28
+
+A. NEIGHBORHOOD SAMPLE
+Total neighborhoods: 54
+Valid core observations: 53
+Missing core observations: 1
+
+B. VARIABLE COVERAGE
+# A tibble: 23 × 2
+   variable                           valid_values
+   <chr>                                     <int>
+ 1 WijkenEnBuurten                              54
+ 2 population                                   54
+ 3 households                                   54
+ 4 single_households                            54
+ 5 households_without_children                  54
+ 6 households_with_children                     54
+ 7 average_household_size                       54
+ 8 housing_stock                                54
+ 9 multifamily_pct                              53
+10 unoccupied_homes_pct                         53
+11 recent_construction_pct                      53
+12 solar_homes_pct                              53
+13 district_heating_homes_pct                   18
+14 gas_m3_dwelling                              53
+15 electricity_kwh_dwelling                     53
+16 net_electricity_kwh_dwelling                 53
+17 district_heating_energy_pct                  18
+18 single_household_pct                         54
+19 children_household_pct                       54
+20 valid_core                                   54
+21 household_count_exceeds_population           54
+22 composition_exceeds_total                    54
+23 household_size_check                         54
+
+C. DEMOGRAPHIC CONSISTENCY
+Household count exceeds population: 0
+Single households exceed total: 0
+
+D. AREAS EXCLUDED FROM CORE SAMPLE
+# A tibble: 1 × 5
+  WijkenEnBuurten population households average_household_size electricity_kwh_dwelling
+  <chr>                <dbl>      <dbl>                  <dbl>                    <dbl>
+1 BU05460407              10         10                    1.3                       NA
+
+E. ZERO GAS CONSUMPTION AREAS
+# A tibble: 1 × 3
+  WijkenEnBuurten gas_m3_dwelling district_heating_homes_pct
+  <chr>                     <dbl>                      <dbl>
+1 BU05460704                    0                         NA
+
+F. INTERPRETATION LIMITS
+No per-capita energy measure calculated yet.
+Energy variables are averages per dwelling.
+District heating requires separate assessment.
+Electricity delivery is not total electricity use.
+Demographic and dwelling denominators need validation.
+Spatial geometry has not yet been joined.
+
+END OF PHASE 1E REPORT

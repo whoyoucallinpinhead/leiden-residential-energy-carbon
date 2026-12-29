@@ -1,0 +1,5 @@
+Measure,Title,Unit,records,neighborhoods,valid_neighborhoods,missing_records,minimum,median,maximum
+M000219,Gemiddeld aardgasverbruik,m3,53,53,53,0,0,720,1310
+M000221,Gemiddelde elektriciteitslevering,kWh,53,53,53,0,1200,2040,3180
+M002874,Stadsverwarming,%,18,18,18,0,7.7,53.85,97.5
+M007944,Gemiddelde netto elektriciteitslevering,kWh,53,53,53,0,1200,1840,2370

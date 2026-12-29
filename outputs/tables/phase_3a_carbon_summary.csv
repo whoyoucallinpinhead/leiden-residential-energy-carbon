@@ -1,0 +1,5 @@
+indicator,n,mean_kg_per_dwelling,median_kg_per_dwelling,min_kg_per_dwelling,max_kg_per_dwelling
+Gas-related CO2e,53,1418.5060377358488,1536.48,0,2795.54
+Grid-electricity-related CO2e,53,703.5290566037736,669.12,393.6,1043.04
+Combined partial CO2e,53,2122.0350943396224,2205.6,393.6,3817.24
+Net-grid sensitivity scenario,53,2030.1950943396228,2176.08,393.6,3551.56

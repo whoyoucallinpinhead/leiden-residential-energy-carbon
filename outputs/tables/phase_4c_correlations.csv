@@ -1,0 +1,5 @@
+"relationship","n","pearson_r","spearman_rho"
+"Household size vs partial carbon",53,0.154409774499405,0.106810487847763
+"Multifamily housing vs partial carbon",53,-0.446085738961415,-0.433397243357063
+"Solar-equipped homes vs partial carbon",53,0.423774636422887,0.306277294721295
+"District heating vs partial carbon",18,-0.964819866856783,-0.975232198142415

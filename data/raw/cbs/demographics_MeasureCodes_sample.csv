@@ -1,0 +1,20 @@
+"Identifier","Index","Title","Description","MeasureGroupId","DataType","Unit","Decimals","PresentationType"
+"GM000C",2,"Gemeentenaam","De naam van de bestuurlijke gemeente. Deze naam volgt de officiële schrijfwijze.","R00000","String","naam",0,""
+"R00003",3,"Soort regio","De gekozen regioaanduiding betreft: Gemeente, Wijk of Buurt.","R00000","String","omschrijving",0,""
+"R00004",4,"Codering","Gemeentecode heeft 4 posities, voorafgegaan door ‘GM’.
+Wijkcode heeft 6 posities: gemeentecode (4) + wijkcode (2), voorafgegaan door ‘WK’.
+Buurtcode heeft 8 posities: gemeentecode (4) + wijkcode (2) + buurtcode (2), voorafgegaan door ‘BU’.","R00000","String","code",0,""
+"M000125",5,"Indelingswijziging gemeente, wijk, buurt","Deze indicator geeft per gemeente, wijk en buurt aan of de cijfers uit deze tabel zonder problemen kunnen worden gekoppeld aan en vergeleken met de cijfers van een jaar eerder, of dat er wijzigingen in de gemeentelijke of Wijk- en Buurtindeling zijn waardoor dit niet kan. Detailinformatie over wijzigingen kan worden verkregen door de wijk- en buurtkaart van twee opeenvolgende jaren met elkaar te vergelijken. Mutaties van grenzen kunnen bijvoorbeeld worden veroorzaakt door verzoeken van gemeenten die mutaties in hun buurten en/of wijken doorgeven, maar ook kleinere kadastrale mutaties, gemeentelijke herindelingen of veranderingen van de door het CBS vastgestelde land-watergrens bij grote watergebieden zoals Noordzee, Wadden, IJsselmeer, Markeermeer en Ooster- en Westerschelde kunnen tot veranderingen leiden
+
+De indicator kent drie mogelijke waarden:
+1: De codering en afbakening van deze gemeente/wijk/buurt is ongewijzigd ten opzichte van het voorgaande jaar. Het is wel mogelijk dat een naamswijziging heeft plaatsgevonden. De cijfers kunnen worden gekoppeld en vergeleken met die van het voorgaande jaar.
+2: De codering van de gemeente/wijk/buurt is veranderd ten opzichte van het voorgaande jaar. De afbakening is ongewijzigd. Om te kunnen koppelen met cijfers van het voorgaande jaar zal eerst moeten worden achterhaald wat de codering van het voorgaande jaar was. Is de koppeling eenmaal geslaagd dan kunnen de cijfers alsnog met elkaar worden vergeleken.
+3: De afbakening van de gemeente/wijk/buurt is veranderd ten opzichte van het voorgaande jaar. Dit kan gepaard zijn gegaan met een gewijzigde codering. De cijfers kunnen niet zonder meer worden vergeleken met die van het voorgaande jaar. Verschillen kunnen immers samenhangen met de verandering in de afbakening van de gemeente, wijk of buurt.
+
+Er worden alleen een wijzigingen in de afbakening geconstateerd wanneer een grens circa 5 meter of meer is verlegd. Kleinere grenswijzigingen worden niet als significant beschouwd.","R00000","String","code",0,""
+"T001036",7,"Aantal inwoners","","M000352","Long","aantal",0,"Absolute"
+"3000",9,"Mannen","","T001038","Long","aantal",0,"Absolute"
+"4000",10,"Vrouwen","","T001038","Long","aantal",0,"Absolute"
+"10680",12,"0 tot 15 jaar","Aantal inwoners dat op 1 januari 0 tot 15 jaar oud is.","10000","Long","aantal",0,"Absolute"
+"53050",13,"15 tot 25 jaar","Aantal inwoners dat op 1 januari 15 tot 25 jaar oud is.","10000","Long","aantal",0,"Absolute"
+"53310",14,"25 tot 45 jaar","Aantal inwoners dat op 1 januari 25 tot 45 jaar oud is.","10000","Long","aantal",0,"Absolute"

@@ -1,0 +1,45 @@
+{
+  "@odata.context": "https://datasets.cbs.nl/odata/v1/CBS/86159NED/$metadata#Observations",
+  "value": [
+    {
+      "Id": 0,
+      "Measure": "GM000C",
+      "ValueAttribute": "None",
+      "StringValue": "Nederland                               ",
+      "Woningkenmerken": "T001100",
+      "WijkenEnBuurten": "NL00"
+    },
+    {
+      "Id": 1,
+      "Measure": "R00003",
+      "ValueAttribute": "None",
+      "StringValue": "Land      ",
+      "Woningkenmerken": "T001100",
+      "WijkenEnBuurten": "NL00"
+    },
+    {
+      "Id": 2,
+      "Measure": "R00004",
+      "ValueAttribute": "None",
+      "StringValue": "NL00      ",
+      "Woningkenmerken": "T001100",
+      "WijkenEnBuurten": "NL00"
+    },
+    {
+      "Id": 3,
+      "Measure": "M000219",
+      "ValueAttribute": "None",
+      "Value": 800,
+      "Woningkenmerken": "T001100",
+      "WijkenEnBuurten": "NL00"
+    },
+    {
+      "Id": 4,
+      "Measure": "M000221",
+      "ValueAttribute": "None",
+      "Value": 2550,
+      "Woningkenmerken": "T001100",
+      "WijkenEnBuurten": "NL00"
+    }
+  ]
+}

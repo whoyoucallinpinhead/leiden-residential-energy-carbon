@@ -1,0 +1,9 @@
+Identifier,Index,Title,Description,DimensionGroupId
+T001100,1,Totaal woningen,,NA
+ZW25810,2,Appartement,Een geheel van bij elkaar horende vertrekken als afzonderlijke woongelegenheid binnen een grotere woning waarbij de opdeling van het gebouw heeft plaatsgevonden volgens het appartementsrecht. Een bovenwoning of flat die geen appartement is wordt niet meegenomen bij het berekenen van de verbruikscijfers.,NA
+ZW25805,3,Tussenwoning,,NA
+ZW25806,4,Hoekwoning,,NA
+ZW10300,5,Twee-onder-één-kap woning,,NA
+ZW10320,6,Vrijstaande woning,,NA
+1014800,7,Eigen woning,Woningen die eigendom zijn of worden van de (toekomstige) bewoners.,NA
+1014850,8,Huurwoning,"Woningen in eigendom van 'toegelaten instellingen' (woningcorporaties), van institutionele beleggers of van particulieren die de woning verhuren aan de bewoner.",NA

@@ -1,0 +1,28 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 3B - MAP INTERPRETATION CAVEATS
+
+The carbon maps are partial estimates, not
+complete residential carbon footprints.
+
+Gas maps represent the reported natural gas
+component using a 2024 Dutch WTW factor.
+
+Grid electricity maps represent delivered
+electricity using a national-average factor.
+
+The combined map omits emissions from
+district heating and on-site energy use.
+
+District heat is particularly important:
+several apparently low-carbon neighborhoods
+report very high district-heating coverage.
+
+Unreported district-heating percentages
+must not be interpreted as zero.
+
+Results are averages per dwelling, not
+neighborhood totals or per-person footprints.
+
+No causal claims are justified.
+
+END OF CAVEATS

@@ -1,0 +1,10 @@
+check,result
+CBS reference year,2024
+Leiden region codes in demographic codebook,54
+Neighborhoods with demographic observations,54
+Neighborhoods with energy observations,54
+Demographic observation rows,6214
+Energy observation rows,393
+Energy housing category,T001100
+Demographic missing numeric values,270
+Energy missing numeric values,162

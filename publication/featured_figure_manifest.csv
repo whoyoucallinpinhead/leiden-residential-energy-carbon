@@ -1,0 +1,7 @@
+"source","destination","description"
+"outputs/figures/11_leiden_three_panel_atlas.png","01_leiden_spatial_atlas.png","Three-panel neighborhood atlas"
+"outputs/maps/07_leiden_final_carbon_demographics.png","02_carbon_demographics.png","Bivariate carbon and household-size map"
+"outputs/maps/06_leiden_partial_carbon_heat_warning_2024.png","03_heating_coverage_warning.png","Partial-carbon map with heating warning"
+"outputs/figures/14_phase_4e_final_interpretation.png","04_model_sensitivity.png","Regression sensitivity and heating groups"
+"outputs/figures/17_housing_heating_carbon.png","05_housing_heating_carbon.png","Housing composition, heating and carbon"
+"figures/Leiden_Residential_Carbon_Map_2024.png","Leiden_Residential_Carbon_Map_2024.png","QGIS neighborhood carbon map 2024"

@@ -1,0 +1,57 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 4D - DISTRICT-HEATING ROBUSTNESS
+Date: 2026-12-28
+
+A. SAMPLE
+Total neighborhoods: 54
+Complete-case neighborhoods: 53
+
+B. HEATING COVERAGE
+# A tibble: 4 × 4
+  heating_group       neighborhoods mean_household_size mean_carbon_t
+  <fct>                       <int>               <dbl>         <dbl>
+1 Not reported                   35                1.72         2.49 
+2 Reported: below 20%             5                1.7          2.01 
+3 Reported: 20-79%                7                1.81         1.46 
+4 Reported: 80%+                  6                2.05         0.852
+
+C. ROBUSTNESS MODELS
+                   sample  n household_coef  conf_low  conf_high     p_value  r_squared               status
+       All complete cases 53     -1.3012544 -2.105187 -0.4973217 0.002072732 0.34798917            Estimated
+ Heating share unreported 35     -0.4533615 -1.279623  0.3729005 0.271710905 0.52130214            Estimated
+   Heating share reported 18      0.1291733 -1.284928  1.5432750 0.847488965 0.03492182            Estimated
+       Reported below 80% 12     -0.2015650 -1.174995  0.7718646 0.645781380 0.37464755            Estimated
+       Reported below 20%  5             NA        NA         NA          NA         NA Too few observations
+
+D. REPORTED VS UNREPORTED COMPARISON
+# A tibble: 2 × 6
+  reporting_status neighborhoods mean_household_size mean_multifamily_pct mean_solar_pct mean_partial_carbon_t
+  <chr>                    <int>               <dbl>                <dbl>          <dbl>                 <dbl>
+1 Not reported                35                1.72                 54             21.0                  2.49
+2 Reported                    18                1.86                 61.1           17.3                  1.41
+
+E. INTERPRETATION
+The dependent variable is a partial
+gas-plus-grid-electricity carbon estimate.
+Delivered district-heating emissions are excluded.
+An unreported heating percentage does not
+mean a zero district-heating share.
+Subsample coefficients are observational.
+Small subsamples may be unstable or
+insufficient for adjusted regression.
+Comparisons across subsamples can reflect
+different neighborhood characteristics.
+Model coefficients do not establish causality.
+Neighborhood averages are not household records.
+
+F. DECISION RULE
+Assess whether the household-size coefficient
+remains similar in sign and magnitude across
+adequately sized comparison samples.
+Do not interpret non-estimable samples as
+evidence supporting or refuting the relationship.
+If coefficients differ substantially, present
+the demographic relationship as conditional
+and sensitive to heating-system coverage.
+
+END OF PHASE 4D REPORT

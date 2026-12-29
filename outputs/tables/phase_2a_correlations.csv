@@ -1,0 +1,5 @@
+relationship,n,pearson_r,spearman_rho,pearson_p
+Household size vs electricity per dwelling,53,0.6454630661988503,0.6011253809159364,1.807365681976753e-7
+Household size vs per-resident proxy,53,-0.6048672310277199,-0.6805828666709085,1.6098346476544054e-6
+Single-person share vs electricity per dwelling,53,-0.6363380399661474,-0.5791829887585586,3.037850924722641e-7
+Single-person share vs per-resident proxy,53,0.5936540799690418,0.6865587455720643,2.7952174864440164e-6

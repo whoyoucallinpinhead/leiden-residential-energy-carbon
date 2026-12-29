@@ -1,0 +1,31 @@
+LEIDEN - PARTIAL RESIDENTIAL CARBON METHOD
+Reference year: 2024
+
+METHOD
+Gas proxy = CBS mean gas m3 per dwelling x 2.134.
+Grid proxy = CBS mean electricity kWh per dwelling x 0.328.
+Combined proxy = sum of those two components.
+Factors use 2024 Dutch WTW accounting.
+
+IMPORTANT LIMITATIONS
+This is not a measured complete household carbon footprint.
+Gas averages may include district-heated dwellings.
+Emissions from delivered district heating are omitted.
+Gross grid electricity delivery is not total electricity use.
+On-site solar generation and self-use are not fully observed.
+Net-grid calculation is only a sensitivity scenario.
+Gas and electricity may use different underlying
+dwelling populations within a neighborhood.
+The combined indicator adds published averages,
+not matched dwelling-level emissions.
+National-average emissions factors cannot describe
+individual electricity contracts or hourly grid intensity.
+No per-capita or neighborhood-total CO2e is claimed.
+These are neighborhood-level proxy estimates.
+
+SOURCES
+https://co2emissiefactoren.nl/factoren/2024/27/135/brandstoffen-energieopwekking-gasvormige-brandstoffen-aardgas-g-gas/
+https://co2emissiefactoren.nl/factoren/2024/11/52/elektriciteit-stroom-onbekend-gridmix/?unit=kwh
+CBS 85984NED and CBS 86159NED
+
+END OF METHOD

@@ -1,0 +1,45 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 4A - FINAL DATA AUDIT
+Date: 2026-12-28
+
+A. DATA COVERAGE
+Neighborhoods: 54
+Valid partial carbon observations: 53
+Reported district heating: 18
+District heating >=80%: 6
+Zero-gas neighborhoods: 1
+
+B. CARBON ARITHMETIC
+Gas factor: 2.134
+Electricity factor: 0.328
+Maximum gas error (kg): 0.000000000000227373675443232
+Maximum grid error (kg): 0
+Maximum partial error (kg): 0.000000000000227373675443232
+Arithmetic check: PASS
+
+C. DENOMINATOR CHECK
+  neighborhoods valid_population valid_households valid_housing_stock households_above_population
+1            54               54               54                  54                           0
+  households_above_housing_stock median_households_per_dwelling median_absolute_household_size_gap
+1                             49                       1.096314                          0.0274024
+
+D. DISTRICT-HEATING COMPARISON
+Both CBS heating variables available: TRUE
+Comparable neighborhoods: 18
+Maximum difference (percentage points): 0.5
+
+E. INTERPRETATION
+Gas and grid-electricity estimates are partial.
+District heating emissions are excluded.
+Missing heating coverage does not mean zero.
+Neighborhood averages are not household records.
+Households and dwellings are distinct denominators.
+Differences in definitions may affect comparisons.
+Correlation does not establish causation.
+
+F. AUDIT STATUS
+Carbon arithmetic is within the audit tolerance.
+CBS variable definitions require interpretation.
+No complete residential carbon footprint is claimed.
+
+END OF PHASE 4A REPORT

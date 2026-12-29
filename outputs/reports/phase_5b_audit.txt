@@ -1,0 +1,72 @@
+LEIDEN HOUSEHOLD ENERGY & CARBON
+PHASE 5B - REPRODUCIBILITY AUDIT
+Date: 2026-12-28
+
+A. SCRIPT SYNTAX
+Scripts checked: 18
+Syntax passes: 18
+
+B. PACKAGE DEPENDENCIES
+Packages identified: 4
+Packages installed: 4
+
+      package installed
+dplyr   dplyr      TRUE
+readr   readr      TRUE
+sf         sf      TRUE
+tidyr   tidyr      TRUE
+
+C. PORTABILITY INDICATORS
+                           script home_directory mac_user_path windows_user_path setwd_call source_call download_call
+1          01_acquire_and_audit.R              0             0                 6          0           0             1
+2       02_download_leiden_data.R              0             0                 5          0           0             1
+3        03_audit_data_coverage.R              0             0                 0          0           0             0
+4   04_build_analytical_dataset.R              0             0                 1          0           0             0
+5                 05_map_leiden.R              0             0                 0          0           0             0
+6   06_explore_household_energy.R              0             0                 0          0           0             0
+7            07_adjusted_models.R              0             0                 0          0           0             0
+8        08_spatial_diagnostics.R              0             0                 0          0           0             0
+9            09_estimate_carbon.R              0             0                 2          0           0             0
+10                10_map_carbon.R              0             0                 0          0           0             0
+11 11_carbon_demographics_atlas.R              0             0                 0          0           0             0
+12          12_final_data_audit.R              0             0                 0          0           0             0
+13               13_final_atlas.R              0             0                 0          0           0             0
+14            14_final_findings.R              0             0                 0          0           0             0
+15        15_heating_robustness.R              0             0                 0          0           0             0
+16      16_final_interpretation.R              0             0                 0          0           0             0
+17          17_portfolio_export.R              0             0                 3          0           0             0
+18     18_reproducibility_audit.R              1             1                 2          0           0             0
+
+D. EXPECTED OUTPUTS
+                                                  file exists
+1  data/processed/leiden_2024_carbon_demographics.gpkg   TRUE
+2      outputs/figures/11_leiden_three_panel_atlas.png   TRUE
+3 outputs/maps/07_leiden_final_carbon_demographics.png   TRUE
+4 outputs/figures/14_phase_4e_final_interpretation.png   TRUE
+5                                  portfolio/README.md   TRUE
+6           portfolio/figures/01_three_panel_atlas.png   TRUE
+7            portfolio/maps/02_carbon_demographics.png   TRUE
+8           portfolio/figures/06_model_sensitivity.png   TRUE
+
+E. SOURCE REFERENCES
+                            reference scripts_containing_reference
+gas_factor                 gas_factor                            2
+electricity_factor electricity_factor                            2
+cbs_demographics     cbs_demographics                            6
+cbs_energy                 cbs_energy                            6
+pdok                             pdok                            7
+
+F. PUBLICATION SCREEN
+Files larger than 95 MB: 0
+Potentially sensitive filenames: 0
+
+G. IMPORTANT QUALIFICATIONS
+Syntax checks do not execute scripts.
+Dependency scanning may miss dynamically loaded packages.
+File existence does not verify analytical correctness.
+Emissions-factor citations require manual verification.
+The audit does not prove clean-session reproducibility.
+The audit does not establish permission to redistribute data.
+No files were uploaded to GitHub.
+
+END OF PHASE 5B REPORT

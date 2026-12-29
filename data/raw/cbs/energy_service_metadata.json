@@ -1,0 +1,45 @@
+{
+  "@odata.context": "https://datasets.cbs.nl/odata/v1/CBS/86159NED/$metadata",
+  "value": [
+    {
+      "name": "MeasureGroups",
+      "kind": "EntitySet",
+      "url": "MeasureGroups"
+    },
+    {
+      "name": "MeasureCodes",
+      "kind": "EntitySet",
+      "url": "MeasureCodes"
+    },
+    {
+      "name": "Dimensions",
+      "kind": "EntitySet",
+      "url": "Dimensions"
+    },
+    {
+      "name": "WoningkenmerkenCodes",
+      "kind": "EntitySet",
+      "url": "WoningkenmerkenCodes"
+    },
+    {
+      "name": "WijkenEnBuurtenGroups",
+      "kind": "EntitySet",
+      "url": "WijkenEnBuurtenGroups"
+    },
+    {
+      "name": "WijkenEnBuurtenCodes",
+      "kind": "EntitySet",
+      "url": "WijkenEnBuurtenCodes"
+    },
+    {
+      "name": "Observations",
+      "kind": "EntitySet",
+      "url": "Observations"
+    },
+    {
+      "name": "Properties",
+      "kind": "Singleton",
+      "url": "Properties"
+    }
+  ]
+}

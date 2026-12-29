@@ -1,0 +1,20 @@
+PHASE 3C - MAP INTERPRETATION NOTES
+
+Carbon estimates are incomplete proxy measures.
+They combine reported average residential gas
+and electricity grid delivery using 2024 factors.
+
+Delivered district heating is not included.
+Black outlines show areas where reported district
+heating coverage is at least 80 percent.
+Missing district heating shares are not zero.
+
+The bivariate map uses neighborhood-level
+household-size and carbon-proxy terciles.
+Quantile boundaries preserve equal values.
+
+These measures are per dwelling, not per capita.
+Associations are ecological, not causal.
+No direct household carbon footprints are measured.
+
+END OF PHASE 3C NOTES

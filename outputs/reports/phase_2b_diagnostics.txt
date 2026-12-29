@@ -1,0 +1,48 @@
+LEIDEN HOUSEHOLD ENERGY PARADOX
+PHASE 2B - ADJUSTED REGRESSION ANALYSIS
+Date: 2026-12-28
+
+A. SAMPLE
+Neighborhoods: 53
+Valid income observations: 20
+
+B. MODEL COMPARISON
+                model  n r_squared adjusted_r_squared residual_sd   AIC
+   M1: Household size 53    0.4166             0.4052       295.2 757.3
+   M2: + Housing type 53    0.5737             0.5566       254.9 742.6
+ M3: + Solar adoption 53    0.6388             0.6166       237.0 735.9
+
+C. MODEL COEFFICIENTS
+                model                   term estimate std_error       p_value conf_low   conf_high
+   M1: Household size            (Intercept) 1048.734   186.105 0.00000076030  675.111 1422.355728
+   M1: Household size average_household_size  620.696   102.848 0.00000018074  414.219  827.172300
+   M2: + Housing type            (Intercept) 2404.037   354.299 0.00000001301 1692.406 3115.668826
+   M2: + Housing type average_household_size  142.410   142.486 0.32238238667 -143.782  428.602091
+   M2: + Housing type        multifamily_pct   -9.051     2.109 0.00008114961  -13.287   -4.815562
+ M3: + Solar adoption            (Intercept) 2218.475   335.322 0.00000002611 1544.621 2892.328727
+ M3: + Solar adoption average_household_size  -20.465   143.389 0.88709526143 -308.615  267.685387
+ M3: + Solar adoption        multifamily_pct   -4.863     2.415 0.04958593709   -9.716   -0.009156
+ M3: + Solar adoption        solar_homes_pct   11.992     4.037 0.00459029481    3.880   20.103996
+
+D. VIF DIAGNOSTICS
+average_household_size        multifamily_pct        solar_homes_pct 
+              3.015865               3.906069               3.970198 
+
+E. INFLUENCE SENSITIVITY
+Most influential neighborhood: BU05460800
+Full M3 household-size coefficient: -20.465
+Without highest-influence neighborhood: -251.049
+
+F. INCOME MODEL
+Not fitted: fewer than 40 neighborhoods with valid income observations.
+
+G. INTERPRETATION LIMITS
+Observational neighborhood-level associations only.
+Outcome: grid electricity delivered per dwelling.
+Solar generation may affect electricity delivery.
+Income model may use a different sample.
+Model coefficients do not establish causation.
+Spatial autocorrelation has not yet been tested.
+Per-resident energy savings are not established.
+
+END OF PHASE 2B REPORT
