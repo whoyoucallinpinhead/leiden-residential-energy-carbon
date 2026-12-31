@@ -1,11 +1,15 @@
+
 # Publication notes
 
-This directory is a staged publication
-snapshot, not a verified GitHub release.
+This directory documents the publication snapshot of the
+Leiden Residential Energy & Carbon project (2024).
+
+The project was published on GitHub in December 2026.
 
 ## Featured figures
 
-See featured_figure_manifest.csv.
+See `featured_figure_manifest.csv` for the six featured figures,
+including the final QGIS residential carbon map.
 
 ## Deliberately excluded from showcase
 
@@ -14,24 +18,36 @@ See featured_figure_manifest.csv.
 
 ## Source scripts
 
-Original numbered scripts are preserved.
+The original numbered R scripts are preserved.
 
-Script 01 and script 02 contain
-overlapping CBS acquisition code.
+Scripts 01 and 02 contain overlapping CBS acquisition code.
+Script 02 is the canonical CBS acquisition workflow.
 
-Script 02 is the canonical
-CBS acquisition workflow.
+## Validation status
 
-## Checks before publication
+An independent review has checked:
 
-- Verify metadata for T001100.
-- Confirm all factor units and boundaries.
-- Test saved-data reproduction.
-- Review data redistribution conditions.
-- Inspect README and figure captions.
-- Review the repository for secrets
-  and unintended personal files.
+- Core carbon calculations and emissions factors.
+- Neighborhood identifiers and spatial geometries.
+- Main correlations and regression estimates.
+- Featured figures and QGIS map classifications.
+- Saved-file integrity and checksums.
 
-## Important
+The project remains an exploratory, neighborhood-level analysis.
 
-No GitHub upload has been performed.
+A complete independent clean-session execution of the entire
+R pipeline has not yet been demonstrated.
+
+Spatial autocorrelation in the carbon-model residuals means
+conventional OLS inference should be interpreted cautiously.
+
+The partial carbon indicator excludes delivered district-heating
+emissions and must not be interpreted as a complete residential
+carbon footprint.
+
+## Research status
+
+Analysis and initial publication completed in December 2026.
+
+Further reproducibility testing and visual refinements may be
+incorporated in subsequent repository updates.
